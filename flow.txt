@@ -1,0 +1,21 @@
+Penjelasan tentang saldo cuti (hak cuti) di aplikasi ini:
+
+1. Siapa yang mengisi saldo/quota cuti pegawai?
+Saldo cuti (hak_cuti) tiap pegawai diisi secara otomatis oleh sistem melalui proses seeding dan/atau pengaturan quota cuti oleh Admin Kepegawaian.
+Saat pertama kali aplikasi di-setup dan dijalankan, seeder akan membuat data quota cuti default untuk semua pegawai sesuai aturan (misal: 12 hari/tahun untuk Cuti Tahunan).
+Admin Kepegawaian juga bisa mengatur/mengubah quota cuti melalui menu Admin → Pengaturan Quota Cuti untuk tiap tahun, jenis kepegawaian, jabatan, dsb.
+2. Kapan dan bagaimana saldo cuti bertambah?
+Saldo cuti untuk tahun berjalan biasanya diberikan di awal tahun (otomatis oleh sistem atau manual oleh admin).
+Setiap tahun baru, sistem (atau admin) akan meng-generate/mengisi hak cuti baru untuk semua pegawai sesuai pengaturan quota.
+Jika ada perubahan quota (misal: promosi jabatan, perubahan aturan), admin bisa update quota cuti pegawai kapan saja.
+3. Apakah di awal tahun sudah langsung diberi quota cuti 1 tahun?
+Ya, secara default pegawai akan langsung mendapat quota cuti tahunan untuk 1 tahun penuh di awal tahun.
+Proses ini bisa otomatis (misal: via seeder atau job tahunan) atau manual oleh admin jika ada kebutuhan khusus.
+4. Apakah saldo cuti bisa diubah?
+Bisa. Admin Kepegawaian dapat mengubah quota cuti pegawai melalui menu pengaturan quota cuti.
+Jika ada penyesuaian (misal: cuti tambahan, pengurangan karena sanksi, dsb), admin bisa edit langsung.
+5. Sumber Data
+Data saldo cuti tersimpan di tabel riwayat_cuti (per pegawai, per tahun, per jenis cuti).
+Setiap permohonan cuti yang disetujui akan otomatis mengurangi saldo cuti pegawai.
+Kesimpulan:
+Pegawai mendapat quota cuti tahunan di awal tahun (otomatis/manual). Admin Kepegawaian bertanggung jawab mengatur dan menyesuaikan quota jika ada perubahan. Setiap pengambilan cuti akan mengurangi saldo secara otomatis.
