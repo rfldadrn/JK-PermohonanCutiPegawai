@@ -75,11 +75,11 @@
                     </div>
                     <div class="sm:col-span-2">
                         <dt class="text-sm font-medium text-gray-500">Alamat Selama Cuti</dt>
-                        <dd class="mt-1 text-sm text-gray-900">{{ $cuti->alamat_selama_cuti ?? '-' }}</dd>
+                        <dd class="mt-1 text-sm text-gray-900">{{ $cuti->alamat_cuti ?? '-' }}</dd>
                     </div>
                     <div>
                         <dt class="text-sm font-medium text-gray-500">No. Telepon</dt>
-                        <dd class="mt-1 text-sm text-gray-900">{{ $cuti->no_telp ?? '-' }}</dd>
+                        <dd class="mt-1 text-sm text-gray-900">{{ $cuti->no_telp_cuti ?? '-' }}</dd>
                     </div>
                     @if($cuti->dokumen_pendukung)
                     <div>
@@ -144,8 +144,19 @@
                     <p class="text-sm font-medium {{ $cuti->status === 'DISETUJUI' ? 'text-green-800' : 'text-red-800' }}">
                         {{ $cuti->status === 'DISETUJUI' ? '✓ Permohonan telah disetujui' : '✗ Permohonan telah ditolak' }}
                     </p>
-                    @if($cuti->alasan_penolakan)
-                        <p class="mt-2 text-sm text-gray-700"><strong>Alasan:</strong> {{ $cuti->alasan_penolakan }}</p>
+                    @if($cuti->catatan_penolakan)
+                        <p class="mt-2 text-sm text-gray-700"><strong>Alasan:</strong> {{ $cuti->catatan_penolakan }}</p>
+                    @endif
+
+                    @if($cuti->status === 'DISETUJUI')
+                        <div class="mt-4">
+                            <a href="{{ route('cuti.surat-pdf', $cuti->id) }}" target="_blank" class="inline-flex items-center rounded-lg border border-emerald-300 bg-emerald-100 px-4 py-2 text-sm font-medium text-emerald-700 hover:bg-emerald-200">
+                                <svg class="mr-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                                </svg>
+                                Cetak Surat Cuti
+                            </a>
+                        </div>
                     @endif
                 </div>
             </div>

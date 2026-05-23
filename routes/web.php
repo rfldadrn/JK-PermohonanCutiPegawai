@@ -26,6 +26,7 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('cuti', App\Http\Controllers\CutiController::class)->except(['edit', 'update', 'destroy']);
     Route::get('cuti/{id}/dokumen', [App\Http\Controllers\CutiController::class, 'downloadDokumen'])->name('cuti.downloadDokumen');
     Route::put('cuti/{id}/cancel', [App\Http\Controllers\CutiController::class, 'cancel'])->name('cuti.cancel');
+    Route::get('cuti/{id}/surat-pdf', [App\Http\Controllers\LaporanController::class, 'exportSuratCutiPdf'])->name('cuti.surat-pdf');
     
     // Admin routes
     Route::middleware(['role:admin|super-admin'])->prefix('admin')->name('admin.')->group(function () {
@@ -67,24 +68,38 @@ Route::middleware(['auth'])->group(function () {
         
         // LAP-02: Rekap Cuti Per Unit Kerja
         Route::get('/lap-02', [App\Http\Controllers\LaporanController::class, 'rekapCutiPerUnitKerja'])->name('lap-02');
+        Route::get('/lap-02/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap02Pdf'])->name('lap-02.export-pdf');
         
         // LAP-03: Rekap Cuti Per Jenis Cuti
         Route::get('/lap-03', [App\Http\Controllers\LaporanController::class, 'rekapCutiPerJenis'])->name('lap-03');
+        Route::get('/lap-03/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap03Pdf'])->name('lap-03.export-pdf');
         
         // LAP-04: Rekap Cuti Per OPD
         Route::get('/lap-04', [App\Http\Controllers\LaporanController::class, 'rekapCutiPerOpd'])->name('lap-04');
+        Route::get('/lap-04/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap04Pdf'])->name('lap-04.export-pdf');
         
         // LAP-05: Pegawai Sedang Cuti Hari Ini
         Route::get('/lap-05', [App\Http\Controllers\LaporanController::class, 'pegawaiSedangCutiHariIni'])->name('lap-05');
+        Route::get('/lap-05/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap05Pdf'])->name('lap-05.export-pdf');
         
         // LAP-06: Sisa Hak Cuti Seluruh Pegawai
         Route::get('/lap-06', [App\Http\Controllers\LaporanController::class, 'sisaHakCutiPegawai'])->name('lap-06');
+        Route::get('/lap-06/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap06Pdf'])->name('lap-06.export-pdf');
         
         // LAP-07: Histori Permohonan Cuti
         Route::get('/lap-07', [App\Http\Controllers\LaporanController::class, 'historiPermohonan'])->name('lap-07');
+        Route::get('/lap-07/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap07Pdf'])->name('lap-07.export-pdf');
         
         // LAP-08: Surat Cuti PDF
         Route::get('/surat-cuti/{id}/pdf', [App\Http\Controllers\LaporanController::class, 'exportSuratCutiPdf'])->name('surat-cuti.pdf');
+        
+        // LAP-09: Master Data Pegawai
+        Route::get('/lap-09', [App\Http\Controllers\LaporanController::class, 'laporanDataPegawai'])->name('lap-09');
+        Route::get('/lap-09/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap09Pdf'])->name('lap-09.export-pdf');
+        
+        // LAP-10: Laporan Pengajuan Cuti
+        Route::get('/lap-10', [App\Http\Controllers\LaporanController::class, 'laporanPengajuanCuti'])->name('lap-10');
+        Route::get('/lap-10/export-pdf', [App\Http\Controllers\LaporanController::class, 'exportLap10Pdf'])->name('lap-10.export-pdf');
     });
     
     // Approval routes

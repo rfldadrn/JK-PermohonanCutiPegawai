@@ -21,8 +21,9 @@ Aplikasi berbasis web untuk digitalisasi proses permohonan dan persetujuan cuti 
 - ✅ Dashboard monitoring seluruh permohonan cuti
 - ✅ Cetak surat cuti resmi format PDF
 - ✅ Kelola data master (jenis cuti, hari libur, quota cuti)
-- ✅ Laporan dan rekap cuti (Excel & PDF)
+- ✅ 10 jenis laporan lengkap (pegawai, cuti, pengajuan) - Excel & PDF
 - ✅ Manajemen data pegawai
+- ✅ Export laporan dengan format profesional siap cetak
 
 ### Untuk Super Admin
 - ✅ Manajemen user dan role
@@ -227,18 +228,29 @@ Pegawai → Atasan Langsung → Pejabat Berwenang → Admin Cetak Surat
 
 ## 📈 Laporan
 
-Aplikasi menyediakan 8 jenis laporan:
+Aplikasi menyediakan 10 jenis laporan lengkap:
 
-1. **LAP-01:** Rekap Cuti Per Pegawai (filter: tahun, NIP, nama)
-2. **LAP-02:** Rekap Cuti Per Unit Kerja (filter: tahun, OPD, unit kerja)
-3. **LAP-03:** Rekap Cuti Per Jenis Cuti (filter: tahun, jenis cuti)
-4. **LAP-04:** Rekap Cuti Per OPD (filter: tahun, OPD)
-5. **LAP-05:** Pegawai Sedang Cuti Hari Ini (tampilan layar)
-6. **LAP-06:** Sisa Hak Cuti Seluruh Pegawai (filter: tahun, OPD)
-7. **LAP-07:** Histori Permohonan Cuti (filter: tanggal, status, jenis cuti)
-8. **LAP-08:** Surat Keputusan Cuti (PDF per permohonan)
+1. **LAP-01:** Rekap Cuti Per Pegawai (filter: tahun, NIP, nama) - Export: Excel & PDF
+2. **LAP-02:** Rekap Cuti Per Unit Kerja (filter: tahun, OPD, unit kerja) - Export: PDF
+3. **LAP-03:** Rekap Cuti Per Jenis Cuti (filter: tahun, jenis cuti) - Export: PDF
+4. **LAP-04:** Rekap Cuti Per OPD (filter: tahun, OPD) - Export: PDF
+5. **LAP-05:** Pegawai Sedang Cuti Hari Ini (filter: OPD, unit kerja) - Export: PDF
+6. **LAP-06:** Sisa Hak Cuti Seluruh Pegawai (filter: tahun, OPD) - Export: PDF
+7. **LAP-07:** Histori Permohonan Cuti (filter: tanggal, status, jenis cuti) - Export: PDF
+8. **LAP-08:** Surat Keputusan Cuti (PDF per permohonan yang disetujui) - Export: PDF
+9. **LAP-09:** Laporan Data Pegawai (filter: OPD, unit kerja, status) - Export: PDF
+10. **LAP-10:** Laporan Pengajuan Cuti (filter: tanggal, status, jenis cuti) - Export: PDF
 
-Format export: **Excel (.xlsx)** dan **PDF**
+**Format Export:**
+- **Excel (.xlsx)** - Untuk laporan yang memerlukan analisis data lebih lanjut
+- **PDF** - Untuk semua laporan dengan format profesional siap cetak (kop surat resmi)
+
+**Fitur Laporan:**
+- ✅ Preview PDF profesional (bukan screenshot UI)
+- ✅ Format tabel terstruktur dengan kop surat BKD Kota Padang
+- ✅ Filter data yang fleksibel
+- ✅ Export langsung dari browser
+- ✅ Siap cetak untuk keperluan administrasi
 
 ## ⚙️ Konfigurasi Quota Cuti Dinamis
 

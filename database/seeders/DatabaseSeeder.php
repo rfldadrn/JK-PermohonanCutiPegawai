@@ -17,6 +17,7 @@ class DatabaseSeeder extends Seeder
             RolePermissionSeeder::class,
             UserDemoSeeder::class,
             CutiQuotaSettingSeeder::class,
+            RiwayatCutiSeeder::class,
         ]);
 
         $this->command->info('');

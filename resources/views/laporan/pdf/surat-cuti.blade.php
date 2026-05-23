@@ -2,166 +2,364 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Surat Keputusan Cuti - {{ $cuti->nomor_permohonan }}</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>Formulir Permintaan dan Pemberian Cuti - {{ $cuti->nomor_permohonan }}</title>
     <style>
+        @page {
+            margin: 8mm 8mm 8mm 8mm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: 'Times New Roman', serif;
+            font-family: 'DejaVu Sans', Arial, sans-serif;
+            font-size: 10px;
+            line-height: 1.15;
+            color: #000;
+            padding: 20px;
+        }
+
+        .header-right {
+            text-align: right;
+            margin-bottom: 4px;
+            font-size: 9px;
+            line-height: 1.2;
+        }
+
+        .doc-title {
+            text-align: center;
+            margin: 2px 0 4px;
+        }
+
+        .doc-title .main {
+            font-weight: 700;
             font-size: 12px;
-            line-height: 1.6;
-            margin: 30px;
+            letter-spacing: 0.2px;
         }
-        .header {
-            text-align: center;
-            margin-bottom: 30px;
+
+        .doc-title .number {
+            margin-top: 2px;
+            font-size: 9.5px;
         }
-        .header h3 {
-            margin: 5px 0;
-            font-size: 14px;
+
+        .section {
+            margin-top: 2px;
         }
-        .content {
-            margin-top: 20px;
-        }
-        .kop-surat {
-            border-bottom: 3px solid #000;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
+
         table {
+            border-collapse: collapse;
             width: 100%;
-            margin: 20px 0;
+            table-layout: fixed;
         }
-        table td {
-            padding: 5px;
+
+        .frm,
+        .frm th,
+        .frm td {
+            border: 0.8px solid #000;
+        }
+
+        .frm th,
+        .frm td {
+            padding: 2px 3px;
             vertical-align: top;
+            font-size: 9.5px;
+            word-wrap: break-word;
         }
-        .ttd {
-            margin-top: 50px;
-            float: right;
+
+        .sec-head {
+            width: 100%;
+            font-weight: 700;
+            text-transform: uppercase;
+            background: #f0f0f0;
+        }
+
+        .label-col {
+            width: 28%;
+            white-space: nowrap;
+        }
+
+        .separator-col {
+            width: 2.5%;
             text-align: center;
-            width: 250px;
         }
-        .ttd-space {
-            height: 80px;
+
+        .checkbox-cell {
+            width: 20%;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .checkmark {
+            display: inline-block;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .tight {
+            line-height: 1.15;
+        }
+
+        .signature-box {
+            text-align: center;
+            min-height: 60px;
+            padding: 1px;
+        }
+
+        .signature-box img {
+            width: 50px;
+            height: 50px;
+            display: block;
+            margin: 0 auto 2px;
+        }
+
+        .signature-box strong {
+            display: block;
+            max-width: 100%;
+            white-space: normal;
+            word-break: break-word;
+            font-size: 8.8px;
+            line-height: 1.1;
+        }
+
+        .signature-placeholder {
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 2px;
+            border: 0.8px solid #000;
+        }
+
+        .small {
+            font-size: 8.5px;
+            line-height: 1.1;
+        }
+
+        .nowrap {
+            white-space: nowrap;
         }
     </style>
 </head>
 <body>
-    <div class="kop-surat">
-        <table style="width: 100%; border: none;">
+    @php
+        $pegawai = $cuti->pegawai;
+        $namaPemohon = $pegawai->nama_lengkap ?? $pegawai->nama;
+        $masaKerja = trim(($pegawai->mk_tahun ?? 0) . ' Tahun ' . ($pegawai->mk_bulan ?? 0) . ' Bulan');
+        $isAtasanApproved = !is_null($cuti->tgl_persetujuan_atasan);
+        $isPejabatApproved = $cuti->status === 'DISETUJUI';
+        $isRejectedByAtasan = $cuti->status === 'DITOLAK' && is_null($cuti->tgl_persetujuan_atasan);
+        $isRejectedByPejabat = $cuti->status === 'DITOLAK' && !is_null($cuti->tgl_persetujuan_atasan);
+
+        $atasanDecision = [
+            'disetujui' => $isAtasanApproved,
+            'perubahan' => false,
+            'ditangguhkan' => in_array($cuti->status, ['MENUNGGU_ATASAN']),
+            'tidak_disetujui' => $isRejectedByAtasan,
+        ];
+
+        $pejabatDecision = [
+            'disetujui' => $isPejabatApproved,
+            'perubahan' => false,
+            'ditangguhkan' => in_array($cuti->status, ['MENUNGGU_PEJABAT']) || $isRejectedByAtasan,
+            'tidak_disetujui' => $isRejectedByPejabat,
+        ];
+
+        $rowFields = [
+            ['label' => 'Nama', 'value' => $namaPemohon],
+            ['label' => 'NIP', 'value' => $pegawai->nip ?? null],
+            ['label' => 'Jabatan', 'value' => $pegawai->jabatan_nama ?? null],
+            ['label' => 'Masa Kerja', 'value' => $masaKerja],
+            ['label' => 'Unit Kerja', 'value' => $pegawai->unitKerja->nama ?? null],
+        ];
+    @endphp
+
+    <div class="header-right">
+        <div>{{ $tempatTanggal }}</div>
+        <div>Kepada Yth</div>
+        <div>Kepala Badan Kepegawaian dan Pengembangan SDM</div>
+        <div>di Padang</div>
+    </div>
+
+    <div class="doc-title">
+        <div class="main">FORMULIR PERMINTAAN DAN PEMBERIAN CUTI</div>
+        <div class="number">Nomor: {{ $cuti->nomor_permohonan }}</div>
+    </div>
+
+    <div class="section">
+        <table class="frm">
             <tr>
-                <td style="width: 15%; text-align: center;">
-                    <img src="{{ public_path('images/logo-padang.png') }}" alt="Logo" style="width: 60px;" onerror="this.style.display='none'">
+                <td colspan="3" class="sec-head">I. DATA PEGAWAI</td>
+            </tr>
+            @foreach($rowFields as $field)
+                @if(!empty($field['value']))
+                <tr>
+                    <td class="label-col">{{ $field['label'] }}</td>
+                    <td class="separator-col">:</td>
+                    <td>{{ $field['value'] }}</td>
+                </tr>
+                @endif
+            @endforeach
+        </table>
+    </div>
+
+    <div class="section">
+        <table class="frm">
+            <tr>
+                <td colspan="2" class="sec-head">II. JENIS CUTI YANG DIAMBIL</td>
+            </tr>
+            <tr>
+                <th>Jenis Cuti</th>
+                <th class="checkbox-cell">Pilihan</th>
+            </tr>
+            @foreach($jenisCutis as $jenis)
+            <tr>
+                <td>{{ $jenis->nama }}</td>
+                <td class="checkbox-cell">{{ $cuti->jenis_cuti_id === $jenis->id ? '✓' : '' }}</td>
+            </tr>
+            @endforeach
+        </table>
+    </div>
+
+    <div class="section">
+        <table class="frm">
+            <tr>
+                <td class="sec-head">III. ALASAN CUTI</td>
+            </tr>
+            <tr>
+                <td>{{ $cuti->keperluan ?: '-' }}</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <table class="frm">
+            <tr>
+                <td colspan="4" class="sec-head">IV. LAMANYA CUTI</td>
+            </tr>
+            <tr>
+                <td style="width:22%;">Selama {{ $cuti->jumlah_hari }} hari</td>
+                <td style="width:30%;">Mulai tanggal {{ $cuti->tanggal_mulai->format('d-m-Y') }}</td>
+                <td style="width:8%; text-align:center;">s/d</td>
+                <td>{{ $cuti->tanggal_selesai->format('d-m-Y') }}</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <table class="frm">
+            <tr>
+                <td colspan="3" class="sec-head">V. CATATAN CUTI</td>
+            </tr>
+            <tr>
+                <th style="width:16%;">Tahun</th>
+                <th style="width:16%;">Sisa</th>
+                <th>Keterangan</th>
+            </tr>
+            @foreach($catatanCuti as $catatan)
+            <tr>
+                <td class="nowrap">{{ $catatan['tahun'] }}</td>
+                <td>{{ $catatan['sisa'] }}</td>
+                <td>{{ $catatan['keterangan'] }}</td>
+            </tr>
+            @endforeach
+        </table>
+    </div>
+
+    <div class="section">
+        <table class="frm">
+            <tr>
+                <td colspan="2" class="sec-head">VI. ALAMAT SELAMA MENJALANKAN CUTI</td>
+            </tr>
+            <tr>
+                <td style="width:56%;" class="tight">
+                    <div>Alamat: {{ $cuti->alamat_cuti ?: '-' }}</div>
+                    <div>Telp: {{ $cuti->no_telp_cuti ?: '-' }}</div>
                 </td>
-                <td style="width: 85%; text-align: center;">
-                    <h2 style="margin: 0; font-size: 16px;">PEMERINTAH KOTA PADANG</h2>
-                    <h2 style="margin: 0; font-size: 16px;">{{ strtoupper($cuti->pegawai->opd->nama ?? 'BADAN KEPEGAWAIAN DAERAH') }}</h2>
-                    <p style="margin: 5px 0; font-size: 11px;">Jl. Bagindo Azis Chan No. 4 Padang | Telepon: (0751) 123456</p>
-                    <p style="margin: 5px 0; font-size: 11px;">Email: {{ $cuti->pegawai->opd->email ?? 'bkd@padang.go.id' }}</p>
+                <td>
+                    <div class="small" style="text-align:center;">Hormat saya,</div>
+                    <div class="signature-box">
+                        @if($qrPemohon)
+                            <img src="data:image/svg+xml;base64,{{ $qrPemohon }}" alt="QR Pemohon">
+                        @else
+                            <div class="signature-placeholder"></div>
+                        @endif
+                        <div><strong>{{ $namaPemohon }}</strong></div>
+                        <div class="small">NIP. {{ $pegawai->nip }}</div>
+                    </div>
                 </td>
             </tr>
         </table>
     </div>
 
-    <div class="content">
-        <div style="text-align: center; margin-bottom: 20px;">
-            <h3 style="text-decoration: underline; margin: 10px 0;">SURAT KEPUTUSAN CUTI</h3>
-            <p style="margin: 5px 0;">Nomor: {{ $cuti->nomor_permohonan }}</p>
-        </div>
-
-        <p>Yang bertanda tangan di bawah ini menerangkan bahwa:</p>
-
-        <table style="border: none; margin-left: 30px;">
+    <div class="section">
+        <table class="frm">
             <tr>
-                <td style="width: 30%;">Nama</td>
-                <td style="width: 5%;">:</td>
-                <td>{{ $cuti->pegawai->nama_lengkap }}</td>
+                <td colspan="5" class="sec-head">VII. PERTIMBANGAN ATASAN LANGSUNG</td>
             </tr>
             <tr>
-                <td>NIP</td>
-                <td>:</td>
-                <td>{{ $cuti->pegawai->nip }}</td>
+                <th style="width:15%;">Disetujui</th>
+                <th style="width:15%;">Perubahan</th>
+                <th style="width:15%;">Ditangguhkan</th>
+                <th style="width:15%;">Tidak Disetujui</th>
+                <th style="width:40%;">Paraf</th>
             </tr>
             <tr>
-                <td>Jabatan</td>
-                <td>:</td>
-                <td>{{ $cuti->pegawai->jabatan_nama ?? '-' }}</td>
+                <td class="checkbox-cell">{!! $atasanDecision['disetujui'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $atasanDecision['perubahan'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $atasanDecision['ditangguhkan'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $atasanDecision['tidak_disetujui'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td rowspan="2" class="signature-box">
+                    @if($qrAtasan)
+                        <img src="data:image/svg+xml;base64,{{ $qrAtasan }}" alt="QR Atasan">
+                    @else
+                        <div class="signature-placeholder"></div>
+                    @endif
+                    <div><strong>{{ $cuti->atasan->nama_lengkap ?? $cuti->atasan->nama ?? '-' }}</strong></div>
+                    <div class="small">NIP. {{ $cuti->atasan->nip ?? '-' }}</div>
+                </td>
             </tr>
             <tr>
-                <td>Unit Kerja</td>
-                <td>:</td>
-                <td>{{ $cuti->pegawai->unitKerja->nama ?? '-' }}</td>
-            </tr>
-            <tr>
-                <td>Masa Kerja</td>
-                <td>:</td>
-                <td>{{ $cuti->pegawai->mk_tahun }} Tahun {{ $cuti->pegawai->mk_bulan }} Bulan</td>
+                <td colspan="4" class="small">Catatan: {{ $isRejectedByAtasan ? ($cuti->catatan_penolakan ?: '-') : '-' }}</td>
             </tr>
         </table>
+    </div>
 
-        <p style="margin-top: 20px;">Telah diberikan izin {{ $cuti->jenisCuti->nama }} dengan keterangan sebagai berikut:</p>
-
-        <table style="border: none; margin-left: 30px;">
+    <div class="section">
+        <table class="frm">
             <tr>
-                <td style="width: 30%;">Jenis Cuti</td>
-                <td style="width: 5%;">:</td>
-                <td>{{ $cuti->jenisCuti->nama }}</td>
+                <td colspan="5" class="sec-head">VIII. KEPUTUSAN PEJABAT BERWENANG MEMBERIKAN CUTI</td>
             </tr>
             <tr>
-                <td>Keperluan</td>
-                <td>:</td>
-                <td>{{ $cuti->keperluan }}</td>
+                <th style="width:15%;">Disetujui</th>
+                <th style="width:15%;">Perubahan</th>
+                <th style="width:15%;">Ditangguhkan</th>
+                <th style="width:15%;">Tidak Disetujui</th>
+                <th style="width:40%;">Paraf</th>
             </tr>
             <tr>
-                <td>Tanggal Mulai</td>
-                <td>:</td>
-                <td>{{ $cuti->tanggal_mulai->format('d F Y') }}</td>
+                <td class="checkbox-cell">{!! $pejabatDecision['disetujui'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $pejabatDecision['perubahan'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $pejabatDecision['ditangguhkan'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td class="checkbox-cell">{!! $pejabatDecision['tidak_disetujui'] ? '<span class="checkmark">&#10003;</span>' : '' !!}</td>
+                <td rowspan="2" class="signature-box">
+                    @if($qrPejabat)
+                        <img src="data:image/svg+xml;base64,{{ $qrPejabat }}" alt="QR Pejabat">
+                    @else
+                        <div class="signature-placeholder"></div>
+                    @endif
+                    <div><strong>{{ $cuti->pejabat->nama_lengkap ?? $cuti->pejabat->nama ?? '-' }}</strong></div>
+                    <div class="small">NIP. {{ $cuti->pejabat->nip ?? '-' }}</div>
+                </td>
             </tr>
             <tr>
-                <td>Tanggal Selesai</td>
-                <td>:</td>
-                <td>{{ $cuti->tanggal_selesai->format('d F Y') }}</td>
-            </tr>
-            <tr>
-                <td>Jumlah Hari</td>
-                <td>:</td>
-                <td>{{ $cuti->jumlah_hari }} hari kerja</td>
-            </tr>
-            <tr>
-                <td>Alamat Selama Cuti</td>
-                <td>:</td>
-                <td>{{ $cuti->alamat_cuti ?? '-' }}</td>
-            </tr>
-            <tr>
-                <td>Telepon</td>
-                <td>:</td>
-                <td>{{ $cuti->no_telp_cuti ?? '-' }}</td>
+                <td colspan="4" class="small">Catatan: {{ $isRejectedByPejabat ? ($cuti->catatan_penolakan ?: '-') : '-' }}</td>
             </tr>
         </table>
-
-        <p style="margin-top: 20px;">Demikian surat keputusan ini dibuat untuk dapat dipergunakan sebagaimana mestinya.</p>
-
-        <div class="ttd">
-            <p>Padang, {{ now()->format('d F Y') }}</p>
-            <p><strong>Kepala {{ $cuti->pegawai->opd->nama ?? 'Badan Kepegawaian Daerah' }}</strong></p>
-            <div class="ttd-space"></div>
-            <p><strong><u>{{ $cuti->pejabat->nama_lengkap ?? '________________________' }}</u></strong></p>
-            <p>NIP. {{ $cuti->pejabat->nip ?? '________________________' }}</p>
-        </div>
-
-        <div style="clear: both;"></div>
-
-        @if($cuti->atasan)
-        <div style="margin-top: 50px; border-top: 1px solid #ccc; padding-top: 10px;">
-            <p style="font-size: 10px; font-style: italic;">
-                Disetujui oleh:<br>
-                Atasan Langsung: {{ $cuti->atasan->nama_lengkap }} ({{ $cuti->tgl_persetujuan_atasan?->format('d/m/Y') }})<br>
-                @if($cuti->pejabat)
-                Pejabat Berwenang: {{ $cuti->pejabat->nama_lengkap }} ({{ $cuti->tgl_persetujuan_pejabat?->format('d/m/Y') }})
-                @endif
-            </p>
-        </div>
-        @endif
     </div>
 </body>
 </html>

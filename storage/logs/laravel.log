@@ -9985,3 +9985,474 @@ Content-Type: text/plain; charset=utf-8
 Content-Transfer-Encoding: quoted-printable
 
 Permohonan Cuti Tahunan dari Rina Marlina, S.Pd, S.Pd telah disetujui oleh atasan langsung. Silakan tinjau untuk persetujuan final.  
+[2026-05-09 16:11:52] local.INFO: CutiController@index {"user_id":9,"user_nip":"199001012020121001","user_nama":"Siti Nurhaliza, S.Sos., M.Si"} 
+[2026-05-09 16:11:52] local.INFO: CutiController@index result {"count":0} 
+[2026-05-09 16:15:43] local.ERROR: Route [laporan.lap-09] not defined. (View: C:\laragon\www\aplikasi-cuti-pemkot-padang\resources\views\laporan\index.blade.php) {"userId":"199002022015032001","exception":"[object] (Illuminate\\View\\ViewException(code: 0): Route [laporan.lap-09] not defined. (View: C:\\laragon\\www\\aplikasi-cuti-pemkot-padang\\resources\\views\\laporan\\index.blade.php) at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:534)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(59): Illuminate/View/Engines/CompilerEngine->handleViewException(Object(Symfony/Component/Routing/Exception/RouteNotFoundException), 1)
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Illuminate/View/Engines/PhpEngine->evaluatePath('C://laragon//www//...', Array)
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(208): Illuminate/View/Engines/CompilerEngine->get('C://laragon//www//...', Array)
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(191): Illuminate/View/View->getContents()
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(160): Illuminate/View/View->renderContents()
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(78): Illuminate/View/View->render()
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(34): Illuminate/Http/Response->setContent(Object(Illuminate/View/View))
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(939): Illuminate/Http/Response->__construct(Object(Illuminate/View/View), 200, Array)
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(906): Illuminate/Routing/Router::toResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Routing/Router->prepareResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Routing/Router->Illuminate/Routing/{closure}(Object(Illuminate/Http/Request))
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/spatie/laravel-permission/src/Middleware/RoleMiddleware.php(37): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Spatie/Permission/Middleware/RoleMiddleware->handle(Object(Illuminate/Http/Request), Object(Closure), 'admin|super-adm...')
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Routing/Middleware/SubstituteBindings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(63): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Auth/Middleware/Authenticate->handle(Object(Illuminate/Http/Request), Object(Closure))
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/VerifyCsrfToken.php(87): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/VerifyCsrfToken->handle(Object(Illuminate/Http/Request), Object(Closure))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middleware/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(120): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#52 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#53 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#54 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#55 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#56 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#57 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#58 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [laporan.lap-09] not defined. at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:534)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(870): Illuminate/Routing/UrlGenerator->route('laporan.lap-09', Array, true)
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/storage/framework/views/2705191e563ccb2737ba37d436f331f5.php(171): route('laporan.lap-09')
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(123): require('C://laragon//www//...')
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(124): Illuminate/Filesystem/Filesystem::Illuminate/Filesystem/{closure}()
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(57): Illuminate/Filesystem/Filesystem->getRequire('C://laragon//www//...', Array)
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Illuminate/View/Engines/PhpEngine->evaluatePath('C://laragon//www//...', Array)
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(208): Illuminate/View/Engines/CompilerEngine->get('C://laragon//www//...', Array)
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(191): Illuminate/View/View->getContents()
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(160): Illuminate/View/View->renderContents()
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(78): Illuminate/View/View->render()
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(34): Illuminate/Http/Response->setContent(Object(Illuminate/View/View))
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(939): Illuminate/Http/Response->__construct(Object(Illuminate/View/View), 200, Array)
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(906): Illuminate/Routing/Router::toResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Routing/Router->prepareResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Routing/Router->Illuminate/Routing/{closure}(Object(Illuminate/Http/Request))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/spatie/laravel-permission/src/Middleware/RoleMiddleware.php(37): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Spatie/Permission/Middleware/RoleMiddleware->handle(Object(Illuminate/Http/Request), Object(Closure), 'admin|super-adm...')
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Routing/Middleware/SubstituteBindings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(63): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Auth/Middleware/Authenticate->handle(Object(Illuminate/Http/Request), Object(Closure))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/VerifyCsrfToken.php(87): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/VerifyCsrfToken->handle(Object(Illuminate/Http/Request), Object(Closure))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middleware/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(120): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#52 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#53 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#54 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#55 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#56 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#57 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#58 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#59 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#60 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#61 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#62 {main}
+"} 
+[2026-05-09 16:16:15] local.ERROR: Route [laporan.lap-09] not defined. (View: C:\laragon\www\aplikasi-cuti-pemkot-padang\resources\views\laporan\index.blade.php) {"userId":"199002022015032001","exception":"[object] (Illuminate\\View\\ViewException(code: 0): Route [laporan.lap-09] not defined. (View: C:\\laragon\\www\\aplikasi-cuti-pemkot-padang\\resources\\views\\laporan\\index.blade.php) at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:534)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(59): Illuminate/View/Engines/CompilerEngine->handleViewException(Object(Symfony/Component/Routing/Exception/RouteNotFoundException), 1)
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Illuminate/View/Engines/PhpEngine->evaluatePath('C://laragon//www//...', Array)
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(208): Illuminate/View/Engines/CompilerEngine->get('C://laragon//www//...', Array)
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(191): Illuminate/View/View->getContents()
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(160): Illuminate/View/View->renderContents()
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(78): Illuminate/View/View->render()
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(34): Illuminate/Http/Response->setContent(Object(Illuminate/View/View))
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(939): Illuminate/Http/Response->__construct(Object(Illuminate/View/View), 200, Array)
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(906): Illuminate/Routing/Router::toResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Routing/Router->prepareResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Routing/Router->Illuminate/Routing/{closure}(Object(Illuminate/Http/Request))
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/spatie/laravel-permission/src/Middleware/RoleMiddleware.php(37): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Spatie/Permission/Middleware/RoleMiddleware->handle(Object(Illuminate/Http/Request), Object(Closure), 'admin|super-adm...')
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Routing/Middleware/SubstituteBindings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(63): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Auth/Middleware/Authenticate->handle(Object(Illuminate/Http/Request), Object(Closure))
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/VerifyCsrfToken.php(87): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/VerifyCsrfToken->handle(Object(Illuminate/Http/Request), Object(Closure))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middleware/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(120): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#52 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#53 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#54 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#55 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#56 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#57 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#58 {main}
+
+[previous exception] [object] (Symfony\\Component\\Routing\\Exception\\RouteNotFoundException(code: 0): Route [laporan.lap-09] not defined. at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/UrlGenerator.php:534)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(870): Illuminate/Routing/UrlGenerator->route('laporan.lap-09', Array, true)
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/storage/framework/views/2705191e563ccb2737ba37d436f331f5.php(171): route('laporan.lap-09')
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(123): require('C://laragon//www//...')
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(124): Illuminate/Filesystem/Filesystem::Illuminate/Filesystem/{closure}()
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(57): Illuminate/Filesystem/Filesystem->getRequire('C://laragon//www//...', Array)
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Illuminate/View/Engines/PhpEngine->evaluatePath('C://laragon//www//...', Array)
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(208): Illuminate/View/Engines/CompilerEngine->get('C://laragon//www//...', Array)
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(191): Illuminate/View/View->getContents()
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/View.php(160): Illuminate/View/View->renderContents()
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(78): Illuminate/View/View->render()
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Response.php(34): Illuminate/Http/Response->setContent(Object(Illuminate/View/View))
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(939): Illuminate/Http/Response->__construct(Object(Illuminate/View/View), 200, Array)
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(906): Illuminate/Routing/Router::toResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Routing/Router->prepareResponse(Object(Illuminate/Http/Request), Object(Illuminate/View/View))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Routing/Router->Illuminate/Routing/{closure}(Object(Illuminate/Http/Request))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/spatie/laravel-permission/src/Middleware/RoleMiddleware.php(37): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Spatie/Permission/Middleware/RoleMiddleware->handle(Object(Illuminate/Http/Request), Object(Closure), 'admin|super-adm...')
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(50): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Routing/Middleware/SubstituteBindings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php(63): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Auth/Middleware/Authenticate->handle(Object(Illuminate/Http/Request), Object(Closure))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/VerifyCsrfToken.php(87): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/VerifyCsrfToken->handle(Object(Illuminate/Http/Request), Object(Closure))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middleware/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(120): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#52 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#53 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#54 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#55 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#56 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#57 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#58 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#59 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#60 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#61 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#62 {main}
+"} 
+[2026-05-23 05:35:35] local.ERROR: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'db_simpeg.sessions' doesn't exist (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: db_simpeg, SQL: select * from `sessions` where `id` = m1KtfpHKz73dDec9J12xUsvc6tBb9ofPjMXpGDXQ limit 1) {"exception":"[object] (Illuminate\\Database\\QueryException(code: 42S02): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'db_simpeg.sessions' doesn't exist (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: db_simpeg, SQL: select * from `sessions` where `id` = m1KtfpHKz73dDec9J12xUsvc6tBb9ofPjMXpGDXQ limit 1) at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php:838)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(794): Illuminate/Database/Connection->runQueryCallback('select * from `...', Array, Object(Closure))
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(411): Illuminate/Database/Connection->run('select * from `...', Array, Object(Closure))
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3505): Illuminate/Database/Connection->select('select * from `...', Array, false)
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3490): Illuminate/Database/Query/Builder->runSelect()
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(4080): Illuminate/Database/Query/Builder->Illuminate/Database/Query/{closure}()
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3489): Illuminate/Database/Query/Builder->onceWithColumns(Array, Object(Closure))
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Concerns/BuildsQueries.php(366): Illuminate/Database/Query/Builder->get(Array)
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3412): Illuminate/Database/Query/Builder->first(Array)
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/DatabaseSessionHandler.php(96): Illuminate/Database/Query/Builder->find('m1KtfpHKz73dDec...')
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(128): Illuminate/Session/DatabaseSessionHandler->read('m1KtfpHKz73dDec...')
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(116): Illuminate/Session/Store->readFromHandler()
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(100): Illuminate/Session/Store->loadSession()
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(146): Illuminate/Session/Store->start()
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Support/helpers.php(393): Illuminate/Session/Middleware/StartSession->Illuminate/Session/Middleware/{closure}(Object(Illuminate/Session/Store))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(143): tap(Object(Illuminate/Session/Store), Object(Closure))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(115): Illuminate/Session/Middleware/StartSession->startSession(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#52 {main}
+
+[previous exception] [object] (PDOException(code: 42S02): SQLSTATE[42S02]: Base table or view not found: 1146 Table 'db_simpeg.sessions' doesn't exist at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php:420)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(420): PDO->prepare('select * from `...')
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(827): Illuminate/Database/Connection->Illuminate/Database/{closure}('select * from `...', Array)
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(794): Illuminate/Database/Connection->runQueryCallback('select * from `...', Array, Object(Closure))
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Connection.php(411): Illuminate/Database/Connection->run('select * from `...', Array, Object(Closure))
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3505): Illuminate/Database/Connection->select('select * from `...', Array, false)
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3490): Illuminate/Database/Query/Builder->runSelect()
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(4080): Illuminate/Database/Query/Builder->Illuminate/Database/Query/{closure}()
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3489): Illuminate/Database/Query/Builder->onceWithColumns(Array, Object(Closure))
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Concerns/BuildsQueries.php(366): Illuminate/Database/Query/Builder->get(Array)
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php(3412): Illuminate/Database/Query/Builder->first(Array)
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/DatabaseSessionHandler.php(96): Illuminate/Database/Query/Builder->find('m1KtfpHKz73dDec...')
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(128): Illuminate/Session/DatabaseSessionHandler->read('m1KtfpHKz73dDec...')
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(116): Illuminate/Session/Store->readFromHandler()
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Store.php(100): Illuminate/Session/Store->loadSession()
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(146): Illuminate/Session/Store->start()
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Support/helpers.php(393): Illuminate/Session/Middleware/StartSession->Illuminate/Session/Middleware/{closure}(Object(Illuminate/Session/Store))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(143): tap(Object(Illuminate/Session/Store), Object(Closure))
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(115): Illuminate/Session/Middleware/StartSession->startSession(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Session/Middleware/StartSession.php(63): Illuminate/Session/Middleware/StartSession->handleStatefulRequest(Object(Illuminate/Http/Request), Object(Illuminate/Session/Store), Object(Closure))
+#19 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Session/Middleware/StartSession->handle(Object(Illuminate/Http/Request), Object(Closure))
+#20 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse.php(36): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#21 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/AddQueuedCookiesToResponse->handle(Object(Illuminate/Http/Request), Object(Closure))
+#22 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Cookie/Middleware/EncryptCookies.php(74): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#23 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Cookie/Middleware/EncryptCookies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#24 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#25 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(821): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#26 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate/Routing/Router->runRouteWithinStack(Object(Illuminate/Routing/Route), Object(Illuminate/Http/Request))
+#27 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(764): Illuminate/Routing/Router->runRoute(Object(Illuminate/Http/Request), Object(Illuminate/Routing/Route))
+#28 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Routing/Router.php(753): Illuminate/Routing/Router->dispatchToRoute(Object(Illuminate/Http/Request))
+#29 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate/Routing/Router->dispatch(Object(Illuminate/Http/Request))
+#30 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(180): Illuminate/Foundation/Http/Kernel->Illuminate/Foundation/Http/{closure}(Object(Illuminate/Http/Request))
+#31 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#32 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#33 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle(Object(Illuminate/Http/Request), Object(Closure))
+#34 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#35 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle(Object(Illuminate/Http/Request), Object(Closure))
+#36 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/TrimStrings->handle(Object(Illuminate/Http/Request), Object(Closure))
+#37 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#38 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePostSize->handle(Object(Illuminate/Http/Request), Object(Closure))
+#39 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(109): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#40 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle(Object(Illuminate/Http/Request), Object(Closure))
+#41 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(61): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#42 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/HandleCors->handle(Object(Illuminate/Http/Request), Object(Closure))
+#43 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#44 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/TrustProxies->handle(Object(Illuminate/Http/Request), Object(Closure))
+#45 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#46 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle(Object(Illuminate/Http/Request), Object(Closure))
+#47 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php(26): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#48 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/Http/Middleware/ValidatePathEncoding->handle(Object(Illuminate/Http/Request), Object(Closure))
+#49 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(137): Illuminate/Pipeline/Pipeline->Illuminate/Pipeline/{closure}(Object(Illuminate/Http/Request))
+#50 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(175): Illuminate/Pipeline/Pipeline->then(Object(Closure))
+#51 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter(Object(Illuminate/Http/Request))
+#52 C:/laragon/www/aplikasi-cuti-pemkot-padang/public/index.php(12): Illuminate/Foundation/Http/Kernel->handle(Object(Illuminate/Http/Request))
+#53 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://laragon//www//...')
+#54 {main}
+"} 
+[2026-05-23 05:40:36] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 05:40:36] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:41:22] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 05:41:22] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:41:43] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 05:41:43] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:42:25] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 05:42:25] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:46:18] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 05:46:18] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:55:39] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 05:55:39] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 05:56:43] local.DEBUG: From: Aplikasi Cuti Pemkot Padang <noreply@pemkotpadang.go.id>
+To: "Ahmad Rizki, S.Pd, M.M" <kabid.dikdas@pemkotpadang.go.id>
+Subject: Permohonan Cuti Baru
+MIME-Version: 1.0
+Date: Sat, 23 May 2026 05:56:43 +0000
+Message-ID: <73c67bccc2d773dc7139ff24ed6a333a@pemkotpadang.go.id>
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Dr Mario Baloyskie, S.Kom mengajukan Cuti Tahunan dari 26/05/2026 sampai 27/05/2026 (2 hari). Silakan tinjau dan berikan persetujuan.  
+[2026-05-23 05:56:44] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 05:56:44] local.INFO: CutiController@index result {"count":1} 
+[2026-05-23 06:06:55] local.DEBUG: From: Aplikasi Cuti Pemkot Padang <noreply@pemkotpadang.go.id>
+To: "Dr. Budi Santoso, M.Pd" <kepala.disdik@pemkotpadang.go.id>
+Subject: Permohonan Cuti Disetujui Atasan
+MIME-Version: 1.0
+Date: Sat, 23 May 2026 06:06:55 +0000
+Message-ID: <d182b6083901e9b829d0c4d226a1514f@pemkotpadang.go.id>
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Permohonan Cuti Tahunan dari Dr Mario Baloyskie, S.Kom telah disetujui oleh atasan langsung. Silakan tinjau untuk persetujuan final.  
+[2026-05-23 06:07:59] local.DEBUG: From: Aplikasi Cuti Pemkot Padang <noreply@pemkotpadang.go.id>
+To: Mario Baloyskie <mario@gmail.com>
+Subject: Permohonan Cuti Disetujui
+MIME-Version: 1.0
+Date: Sat, 23 May 2026 06:07:59 +0000
+Message-ID: <bbdd8541d9fd549dcfec4b84495b9b01@pemkotpadang.go.id>
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Selamat! Permohonan Cuti Tahunan Anda dari 26/05/2026 sampai 27/05/2026 telah disetujui.  
+[2026-05-23 06:08:08] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 06:08:08] local.INFO: CutiController@index result {"count":1} 
+[2026-05-23 06:08:14] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 06:08:14] local.INFO: CutiController@index result {"count":1} 
+[2026-05-23 06:09:03] local.INFO: CutiController@index {"user_id":7,"user_nip":"199001012015031002","user_nama":"Mario Baloyskie"} 
+[2026-05-23 06:09:03] local.INFO: CutiController@index result {"count":1} 
+[2026-05-23 06:10:13] local.INFO: CutiController@index {"user_id":4,"user_nip":"198008082005021001","user_nama":"Ahmad Rizki, S.Pd, M.M"} 
+[2026-05-23 06:10:13] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:11:06] local.INFO: CutiController@index {"user_id":3,"user_nip":"197505152000031001","user_nama":"Dr. Budi Santoso, M.Pd"} 
+[2026-05-23 06:11:06] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:24:27] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:24:27] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:24:49] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:24:49] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:24:58] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:24:58] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:25:59] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:25:59] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:27:01] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:27:01] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:27:05] local.ERROR: PHP Parse error: Syntax error, unexpected '=' on line 1 {"exception":"[object] (Psy\\Exception\\ParseErrorException(code: 0): PHP Parse error: Syntax error, unexpected '=' on line 1 at C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/Exception/ParseErrorException.php:44)
+[stacktrace]
+#0 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/CodeCleaner.php(657): Psy/Exception/ParseErrorException::fromParseError(Object(PhpParser/Error))
+#1 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/CodeCleaner.php(273): Psy/CodeCleaner->parse('<?php use App//M...', false)
+#2 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/Shell.php(1358): Psy/CodeCleaner->clean(Array, false)
+#3 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/Shell.php(1465): Psy/Shell->appendCode('use App//Models//...', true, false)
+#4 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/psy/psysh/src/Shell.php(2173): Psy/Shell->setCode('use App//Models//...', true)
+#5 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/tinker/src/Console/TinkerCommand.php(77): Psy/Shell->execute('use App//Models//...')
+#6 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Laravel/Tinker/Console/TinkerCommand->handle()
+#7 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate/Container/BoundMethod::Illuminate/Container/{closure}()
+#8 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate/Container/Util::unwrapIfClosure(Object(Closure))
+#9 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate/Container/BoundMethod::callBoundMethod(Object(Illuminate/Foundation/Application), Array, Object(Closure))
+#10 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Container/Container.php(799): Illuminate/Container/BoundMethod::call(Object(Illuminate/Foundation/Application), Array, Array, NULL)
+#11 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate/Container/Container->call(Array)
+#12 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/symfony/console/Command/Command.php(341): Illuminate/Console/Command->execute(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#13 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony/Component/Console/Command/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Illuminate/Console/OutputStyle))
+#14 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/symfony/console/Application.php(1117): Illuminate/Console/Command->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#15 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/symfony/console/Application.php(356): Symfony/Component/Console/Application->doRunCommand(Object(Laravel/Tinker/Console/TinkerCommand), Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#16 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/symfony/console/Application.php(195): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#17 C:/laragon/www/aplikasi-cuti-pemkot-padang/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#18 C:/laragon/www/aplikasi-cuti-pemkot-padang/artisan(10): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#19 {main}
+"} 
+[2026-05-23 06:41:15] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:41:15] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:42:25] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:42:25] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:42:41] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:42:41] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:47:02] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:47:02] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:52:27] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:52:27] local.INFO: CutiController@index result {"count":0} 
+[2026-05-23 06:53:00] local.INFO: CutiController@index {"user_id":5,"user_nip":"199206152019032001","user_nama":"Rina Marlina, S.Pd"} 
+[2026-05-23 06:53:00] local.INFO: CutiController@index result {"count":0} 

@@ -11,6 +11,7 @@
         "laravel/tinker": "^2.10",
         "maatwebsite/excel": "*",
         "phpoffice/phpspreadsheet": "*",
+        "simplesoftwareio/simple-qrcode": "^4.2",
         "spatie/laravel-permission": "^6.0"
     },
     "require-dev": {

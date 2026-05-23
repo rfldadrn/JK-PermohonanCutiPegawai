@@ -233,6 +233,28 @@ class LaporanService
     }
 
     /**
+     * LAP-08: Master Data Pegawai
+     */
+    public function laporanDataPegawai(?string $opdKode = null, ?string $unitKerjaKode = null, ?string $statusAktif = null)
+    {
+        $query = Pegawai::with(['opd', 'unitKerja']);
+
+        if ($opdKode) {
+            $query->where('opd_id', $opdKode);
+        }
+
+        if ($unitKerjaKode) {
+            $query->where('unit_kerja_id', $unitKerjaKode);
+        }
+
+        if ($statusAktif !== null) {
+            $query->where('is_active', $statusAktif);
+        }
+
+        return $query->orderBy('nama')->get();
+    }
+
+    /**
      * Get statistik dashboard untuk admin
      */
     public function getStatistikDashboard()
