@@ -50,7 +50,15 @@ class ApprovalController extends Controller
 
     public function approve(Request $request, $id)
     {
-        $result = $this->cutiService->setujuiPermohonan($id, Auth::user());
+        $validated = $request->validate([
+            'catatan' => ['required', 'string', 'min:5', 'max:1000'],
+        ], [
+            'catatan.required' => 'Keterangan disetujui wajib diisi.',
+            'catatan.min' => 'Keterangan disetujui minimal 5 karakter.',
+            'catatan.max' => 'Keterangan disetujui maksimal 1000 karakter.',
+        ]);
+
+        $result = $this->cutiService->setujuiPermohonan($id, Auth::user(), $validated['catatan']);
         
         if ($result['success']) {
             return redirect()->route('approval.index')->with('success', $result['message']);
@@ -61,7 +69,15 @@ class ApprovalController extends Controller
 
     public function reject(Request $request, $id)
     {
-        $result = $this->cutiService->tolakPermohonan($id, Auth::user(), $request->alasan);
+        $validated = $request->validate([
+            'alasan' => ['required', 'string', 'min:5', 'max:1000'],
+        ], [
+            'alasan.required' => 'Keterangan ditolak wajib diisi.',
+            'alasan.min' => 'Keterangan ditolak minimal 5 karakter.',
+            'alasan.max' => 'Keterangan ditolak maksimal 1000 karakter.',
+        ]);
+
+        $result = $this->cutiService->tolakPermohonan($id, Auth::user(), $validated['alasan']);
         
         if ($result['success']) {
             return redirect()->route('approval.index')->with('success', $result['message']);

@@ -128,22 +128,22 @@
 
                     <!-- Alamat Selama Cuti -->
                     <div class="mt-6">
-                        <label for="alamat_selama_cuti" class="block text-sm font-medium text-gray-700 mb-2">
+                        <label for="alamat_cuti" class="block text-sm font-medium text-gray-700 mb-2">
                             Alamat Selama Cuti <span class="text-red-500">*</span>
                         </label>
-                        <textarea name="alamat_selama_cuti" id="alamat_selama_cuti" rows="2" class="form-input @error('alamat_selama_cuti') border-red-500 @enderror" placeholder="Masukkan alamat lengkap..." required>{{ old('alamat_selama_cuti') }}</textarea>
-                        @error('alamat_selama_cuti')
+                        <textarea name="alamat_cuti" id="alamat_cuti" rows="2" class="form-input @error('alamat_cuti') border-red-500 @enderror" placeholder="Masukkan alamat lengkap..." required>{{ old('alamat_cuti') }}</textarea>
+                        @error('alamat_cuti')
                             <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
                         @enderror
                     </div>
 
                     <!-- No Telepon -->
                     <div class="mt-6">
-                        <label for="no_telp" class="block text-sm font-medium text-gray-700 mb-2">
+                        <label for="no_telp_cuti" class="block text-sm font-medium text-gray-700 mb-2">
                             No. Telepon Selama Cuti <span class="text-red-500">*</span>
                         </label>
-                        <input type="tel" name="no_telp" id="no_telp" class="form-input @error('no_telp') border-red-500 @enderror" placeholder="08xxxxxxxxxx" pattern="[0-9]{10,15}" value="{{ old('no_telp') }}" required>
-                        @error('no_telp')
+                        <input type="tel" name="no_telp_cuti" id="no_telp_cuti" class="form-input @error('no_telp_cuti') border-red-500 @enderror" placeholder="08xxxxxxxxxx" pattern="[0-9]{10,15}" value="{{ old('no_telp_cuti') }}" required>
+                        @error('no_telp_cuti')
                             <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
                         @enderror
                     </div>

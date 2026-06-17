@@ -25,6 +25,8 @@ class PermohonanCuti extends Model
         'no_telp_cuti',
         'dokumen_pendukung',
         'status',
+        'catatan_atasan',
+        'catatan_pejabat',
         'catatan_penolakan',
         'atasan_id',
         'pejabat_id',

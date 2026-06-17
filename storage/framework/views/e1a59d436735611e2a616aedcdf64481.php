@@ -47,7 +47,7 @@
         }
 
         .section {
-            margin-top: 2px;
+            margin-top: 10px;
         }
 
         table {
@@ -78,12 +78,12 @@
         }
 
         .label-col {
-            width: 28%;
+            width: 25%;
             white-space: nowrap;
         }
 
         .separator-col {
-            width: 2.5%;
+            width: 1px;
             text-align: center;
         }
 
@@ -193,13 +193,12 @@
     <div class="section">
         <table class="frm">
             <tr>
-                <td colspan="3" class="sec-head">I. DATA PEGAWAI</td>
+                <td colspan="2" class="sec-head">I. DATA PEGAWAI</td>
             </tr>
             <?php $__currentLoopData = $rowFields; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $field): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
                 <?php if(!empty($field['value'])): ?>
                 <tr>
                     <td class="label-col"><?php echo e($field['label']); ?></td>
-                    <td class="separator-col">:</td>
                     <td><?php echo e($field['value']); ?></td>
                 </tr>
                 <?php endif; ?>
@@ -324,7 +323,7 @@
                 </td>
             </tr>
             <tr>
-                <td colspan="4" class="small">Catatan: <?php echo e($isRejectedByAtasan ? ($cuti->catatan_penolakan ?: '-') : '-'); ?></td>
+                <td colspan="4" class="small">Catatan: <?php echo e($cuti->catatan_atasan ?: ($isRejectedByAtasan ? ($cuti->catatan_penolakan ?: '-') : '-')); ?></td>
             </tr>
         </table>
     </div>
@@ -357,7 +356,7 @@
                 </td>
             </tr>
             <tr>
-                <td colspan="4" class="small">Catatan: <?php echo e($isRejectedByPejabat ? ($cuti->catatan_penolakan ?: '-') : '-'); ?></td>
+                <td colspan="4" class="small">Catatan: <?php echo e($cuti->catatan_pejabat ?: ($isRejectedByPejabat ? ($cuti->catatan_penolakan ?: '-') : '-')); ?></td>
             </tr>
         </table>
     </div>

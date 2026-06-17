@@ -35,6 +35,13 @@
             <?php echo e($status['label']); ?>
 
         </div>
+
+        <?php if($cuti->status === 'DITOLAK' && $cuti->catatan_penolakan): ?>
+            <div class="mt-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3">
+                <p class="text-sm font-semibold text-red-800">Keterangan Ditolak</p>
+                <p class="mt-1 text-sm text-red-700"><?php echo e($cuti->catatan_penolakan); ?></p>
+            </div>
+        <?php endif; ?>
     </div>
 
     <div class="space-y-6">
@@ -85,8 +92,14 @@
 
                     <!-- Alasan -->
                     <div class="sm:col-span-2">
-                        <dt class="text-sm font-medium text-gray-500">Alasan Cuti</dt>
-                        <dd class="mt-1 text-base text-gray-900"><?php echo e($cuti->alasan ?? '-'); ?></dd>
+                        <dt class="text-sm font-medium text-gray-500">Keperluan/Alasan Cuti</dt>
+                        <dd class="mt-1 text-base text-gray-900"><?php echo e($cuti->keperluan ?? '-'); ?></dd>
+                    </div>
+
+                    <!-- No. Telepon Selama Cuti -->
+                    <div>
+                        <dt class="text-sm font-medium text-gray-500">No. Telepon Selama Cuti</dt>
+                        <dd class="mt-1 text-base text-gray-900"><?php echo e($cuti->no_telp_cuti ?? '-'); ?></dd>
                     </div>
 
                     <!-- Dokumen Pendukung -->
@@ -94,7 +107,7 @@
                     <div class="sm:col-span-2">
                         <dt class="text-sm font-medium text-gray-500">Dokumen Pendukung</dt>
                         <dd class="mt-2">
-                            <a href="<?php echo e($dokumenUrl); ?>" target="_blank" class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <a href="<?php echo e(asset('storage/' . $cuti->dokumen_pendukung)); ?>" target="_blank" class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500">
                                 <svg class="mr-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                                 </svg>
@@ -180,6 +193,9 @@
                                             <?php if($cuti->catatan_atasan): ?>
                                                 <p class="mt-1 text-sm text-gray-600"><em>"<?php echo e($cuti->catatan_atasan); ?>"</em></p>
                                             <?php endif; ?>
+                                            <?php if($cuti->status == 'DITOLAK' && !$cuti->tgl_persetujuan_atasan && $cuti->catatan_penolakan): ?>
+                                                <p class="mt-1 text-sm text-red-700"><strong>Keterangan Ditolak:</strong> <?php echo e($cuti->catatan_penolakan); ?></p>
+                                            <?php endif; ?>
                                         </div>
                                         <?php if($cuti->tgl_persetujuan_atasan): ?>
                                             <div class="whitespace-nowrap text-right text-sm text-gray-500">
@@ -233,6 +249,9 @@
                                             <p class="text-sm text-gray-500"><?php echo e($cuti->pejabat->nama ?? 'Belum ditentukan'); ?></p>
                                             <?php if($cuti->catatan_pejabat): ?>
                                                 <p class="mt-1 text-sm text-gray-600"><em>"<?php echo e($cuti->catatan_pejabat); ?>"</em></p>
+                                            <?php endif; ?>
+                                            <?php if($cuti->status == 'DITOLAK' && $cuti->tgl_persetujuan_atasan && $cuti->catatan_penolakan): ?>
+                                                <p class="mt-1 text-sm text-red-700"><strong>Keterangan Ditolak:</strong> <?php echo e($cuti->catatan_penolakan); ?></p>
                                             <?php endif; ?>
                                         </div>
                                         <?php if($cuti->tgl_persetujuan_pejabat): ?>

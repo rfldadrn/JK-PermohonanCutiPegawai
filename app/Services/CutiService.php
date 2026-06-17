@@ -359,7 +359,7 @@ class CutiService
     /**
      * Setujui permohonan cuti (untuk atasan atau pejabat)
      */
-    public function setujuiPermohonan(int $permohonanId, Pegawai $approver): array
+    public function setujuiPermohonan(int $permohonanId, Pegawai $approver, ?string $catatan = null): array
     {
         $permohonan = PermohonanCuti::findOrFail($permohonanId);
 
@@ -370,6 +370,7 @@ class CutiService
             $permohonan->update([
                 'status' => PermohonanCuti::STATUS_MENUNGGU_PEJABAT,
                 'tgl_persetujuan_atasan' => now(),
+                'catatan_atasan' => $catatan,
             ]);
 
             // Kirim notifikasi ke pejabat
@@ -388,6 +389,7 @@ class CutiService
             $permohonan->update([
                 'status' => PermohonanCuti::STATUS_DISETUJUI,
                 'tgl_persetujuan_pejabat' => now(),
+                'catatan_pejabat' => $catatan,
             ]);
 
             // Potong saldo cuti

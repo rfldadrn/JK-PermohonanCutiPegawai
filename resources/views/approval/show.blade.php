@@ -3,7 +3,7 @@
 @section('page-title', 'Detail Permohonan untuk Persetujuan')
 
 @section('content')
-<div class="py-6" x-data="{ showRejectModal: false, alasanPenolakan: '' }">
+<div class="py-6" x-data="{ showApproveModal: @js($errors->has('catatan')), showRejectModal: @js($errors->has('alasan')), catatanPersetujuan: @js(old('catatan', '')), alasanPenolakan: @js(old('alasan', '')) }">
     <!-- Header -->
     <div class="mb-6 flex items-center justify-between">
         <div>
@@ -85,7 +85,7 @@
                     <div>
                         <dt class="text-sm font-medium text-gray-500">Dokumen Pendukung</dt>
                         <dd class="mt-1">
-                            <a href="{{ route('cuti.downloadDokumen', $cuti->id) }}" target="_blank" class="inline-flex items-center text-sm font-medium text-primary-600 hover:text-primary-700">
+                            <a href="{{ asset('storage/' . $cuti->dokumen_pendukung) }}" target="_blank" class="inline-flex items-center text-sm font-medium text-primary-600 hover:text-primary-700">
                                 <svg class="mr-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                                 </svg>
@@ -119,15 +119,12 @@
                 
                 <div class="flex items-center gap-4">
                     <!-- Approve Button -->
-                    <form method="POST" action="{{ route('approval.approve', $cuti->id) }}" class="flex-1">
-                        @csrf
-                        <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition-colors">
-                            <svg class="mr-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            </svg>
-                            Setujui Permohonan
-                        </button>
-                    </form>
+                    <button @click="showApproveModal = true" type="button" class="flex-1 inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition-colors">
+                        <svg class="mr-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Setujui Permohonan
+                    </button>
 
                     <!-- Reject Button -->
                     <button @click="showRejectModal = true" type="button" class="flex-1 inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition-colors">
@@ -145,7 +142,15 @@
                         {{ $cuti->status === 'DISETUJUI' ? '✓ Permohonan telah disetujui' : '✗ Permohonan telah ditolak' }}
                     </p>
                     @if($cuti->catatan_penolakan)
-                        <p class="mt-2 text-sm text-gray-700"><strong>Alasan:</strong> {{ $cuti->catatan_penolakan }}</p>
+                        <p class="mt-2 text-sm text-gray-700"><strong>Keterangan Ditolak:</strong> {{ $cuti->catatan_penolakan }}</p>
+                    @endif
+
+                    @if($cuti->catatan_atasan)
+                        <p class="mt-2 text-sm text-gray-700"><strong>Keterangan Disetujui Atasan:</strong> {{ $cuti->catatan_atasan }}</p>
+                    @endif
+
+                    @if($cuti->catatan_pejabat)
+                        <p class="mt-2 text-sm text-gray-700"><strong>Keterangan Disetujui Pejabat:</strong> {{ $cuti->catatan_pejabat }}</p>
                     @endif
 
                     @if($cuti->status === 'DISETUJUI')
@@ -233,6 +238,48 @@
         </div>
     </div>
 
+    <!-- Approve Modal -->
+    <div x-show="showApproveModal" class="fixed inset-0 z-50 overflow-y-auto" x-cloak>
+        <div class="flex min-h-screen items-center justify-center px-4">
+            <div @click="showApproveModal = false" class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+
+            <div class="relative transform overflow-hidden rounded-lg bg-white text-left shadow-xl transition-all sm:w-full sm:max-w-lg">
+                <form method="POST" action="{{ route('approval.approve', $cuti->id) }}">
+                    @csrf
+                    <div class="bg-white px-6 py-5">
+                        <div class="flex items-center mb-4">
+                            <div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-green-100">
+                                <svg class="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-lg font-semibold text-gray-900">Setujui Permohonan</h3>
+                                <p class="text-sm text-gray-500">Berikan keterangan persetujuan</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <label for="catatan" class="block text-sm font-medium text-gray-700 mb-2">Keterangan Disetujui *</label>
+                            <textarea name="catatan" id="catatan" x-model="catatanPersetujuan" rows="4" class="form-input" placeholder="Jelaskan keterangan persetujuan..." required>{{ old('catatan') }}</textarea>
+                            @error('catatan')
+                                <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
+                            @enderror
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 px-6 py-4 flex items-center justify-end gap-3">
+                        <button type="button" @click="showApproveModal = false" class="btn-secondary">
+                            Batal
+                        </button>
+                        <button type="submit" class="btn-primary bg-green-600 hover:bg-green-700">
+                            Setujui Permohonan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
     <!-- Reject Modal -->
     <div x-show="showRejectModal" class="fixed inset-0 z-50 overflow-y-auto" x-cloak>
         <div class="flex min-h-screen items-center justify-center px-4">
@@ -250,13 +297,16 @@
                             </div>
                             <div class="ml-4">
                                 <h3 class="text-lg font-semibold text-gray-900">Tolak Permohonan</h3>
-                                <p class="text-sm text-gray-500">Berikan alasan penolakan</p>
+                                <p class="text-sm text-gray-500">Berikan keterangan penolakan</p>
                             </div>
                         </div>
 
                         <div class="mt-4">
-                            <label for="alasan" class="block text-sm font-medium text-gray-700 mb-2">Alasan Penolakan *</label>
-                            <textarea name="alasan" id="alasan" x-model="alasanPenolakan" rows="4" class="form-input" placeholder="Jelaskan alasan penolakan..." required></textarea>
+                            <label for="alasan" class="block text-sm font-medium text-gray-700 mb-2">Keterangan Ditolak *</label>
+                            <textarea name="alasan" id="alasan" x-model="alasanPenolakan" rows="4" class="form-input" placeholder="Jelaskan keterangan penolakan..." required>{{ old('alasan') }}</textarea>
+                            @error('alasan')
+                                <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
+                            @enderror
                         </div>
                     </div>
                     <div class="bg-gray-50 px-6 py-4 flex items-center justify-end gap-3">

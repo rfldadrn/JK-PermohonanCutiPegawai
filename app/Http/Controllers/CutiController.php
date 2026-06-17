@@ -67,13 +67,20 @@ class CutiController extends Controller
 
     public function store(Request $request)
     {
+        // Normalisasi nama field agar kompatibel dengan form lama/baru
+        $request->merge([
+            'keperluan' => $request->input('keperluan', $request->input('alasan')),
+            'alamat_cuti' => $request->input('alamat_cuti', $request->input('alamat_selama_cuti')),
+            'no_telp_cuti' => $request->input('no_telp_cuti', $request->input('no_telp', $request->input('telepon_darurat'))),
+        ]);
+
         $request->validate([
             'jenis_cuti_id' => 'required|exists:jenis_cuti,id',
             'tanggal_mulai' => 'required|date|after_or_equal:today',
             'tanggal_selesai' => 'required|date|after_or_equal:tanggal_mulai',
             'keperluan' => 'required|string|max:1000',
-            'alamat_cuti' => 'nullable|string|max:500',
-            'no_telp_cuti' => 'nullable|string|max:15',
+            'alamat_cuti' => 'required|string|max:500',
+            'no_telp_cuti' => 'required|string|max:15',
             'dokumen_pendukung' => 'nullable|file|mimes:pdf,jpg,jpeg,png|max:2048',
         ]);
 
