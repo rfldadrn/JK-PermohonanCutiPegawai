@@ -136,15 +136,15 @@
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">TMT PNS</label>
-                            <input type="date" name="tmt_pns" value="{{ old('tmt_pns') }}" class="form-input">
+                            <input type="date" id="tmt_pns" name="tmt_pns" value="{{ old('tmt_pns') }}" class="form-input">
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">MK Tahun</label>
-                            <input type="number" name="mk_tahun" value="{{ old('mk_tahun', 0) }}" min="0" class="form-input">
+                            <input type="number" id="mk_tahun" name="mk_tahun" value="{{ old('mk_tahun', 0) }}" min="0" class="form-input">
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">MK Bulan</label>
-                            <input type="number" name="mk_bulan" value="{{ old('mk_bulan', 0) }}" min="0" max="11" class="form-input">
+                            <input type="number" id="mk_bulan" name="mk_bulan" value="{{ old('mk_bulan', 0) }}" min="0" max="11" class="form-input">
                         </div>
                         <div class="col-span-2">
                             <label class="block text-sm font-medium text-gray-700 mb-2">Golongan</label>
@@ -230,11 +230,27 @@
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">Password <span class="text-red-500">*</span></label>
-                            <input type="password" name="password" required class="form-input" placeholder="Min 8 karakter">
+                            <div class="relative">
+                                <input type="password" id="password" name="password" required class="form-input pr-10" placeholder="Min 8 karakter">
+                                <button type="button" id="toggle_password" class="absolute inset-y-0 right-0 flex items-center px-3 text-gray-500 hover:text-gray-700" aria-label="Tampilkan password">
+                                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.964-7.178z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">Konfirmasi Password <span class="text-red-500">*</span></label>
-                            <input type="password" name="password_confirmation" required class="form-input">
+                            <div class="relative">
+                                <input type="password" id="password_confirmation" name="password_confirmation" required class="form-input pr-10">
+                                <button type="button" id="toggle_password_confirmation" class="absolute inset-y-0 right-0 flex items-center px-3 text-gray-500 hover:text-gray-700" aria-label="Tampilkan konfirmasi password">
+                                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.964-7.178z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
                         <div class="col-span-2 space-y-2">
                             <label class="flex items-center">
@@ -285,3 +301,93 @@
     </form>
 </div>
 @endsection
+
+@push('scripts')
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const tmtPnsInput = document.getElementById('tmt_pns');
+        const mkTahunInput = document.getElementById('mk_tahun');
+        const mkBulanInput = document.getElementById('mk_bulan');
+
+        const parseDateInput = function (value) {
+            if (!value) {
+                return null;
+            }
+
+            const parts = value.split('-');
+            if (parts.length !== 3) {
+                return null;
+            }
+
+            const year = Number(parts[0]);
+            const month = Number(parts[1]);
+            const day = Number(parts[2]);
+
+            if (!Number.isInteger(year) || !Number.isInteger(month) || !Number.isInteger(day)) {
+                return null;
+            }
+
+            return new Date(year, month - 1, day);
+        };
+
+        const calculateMasaKerja = function () {
+            if (!tmtPnsInput || !mkTahunInput || !mkBulanInput || !tmtPnsInput.value) {
+                return;
+            }
+
+            const tmtDate = parseDateInput(tmtPnsInput.value);
+            if (!tmtDate || Number.isNaN(tmtDate.getTime())) {
+                return;
+            }
+
+            const today = new Date();
+            let years = today.getFullYear() - tmtDate.getFullYear();
+            let months = today.getMonth() - tmtDate.getMonth();
+
+            if (today.getDate() < tmtDate.getDate()) {
+                months -= 1;
+            }
+
+            if (months < 0) {
+                years -= 1;
+                months += 12;
+            }
+
+            if (years < 0) {
+                years = 0;
+                months = 0;
+            }
+
+            mkTahunInput.value = years;
+            mkBulanInput.value = months;
+        };
+
+        if (tmtPnsInput) {
+            tmtPnsInput.addEventListener('input', calculateMasaKerja);
+            tmtPnsInput.addEventListener('change', calculateMasaKerja);
+            calculateMasaKerja();
+        }
+
+        const togglePasswordVisibility = function (inputId, buttonId) {
+            const input = document.getElementById(inputId);
+            const button = document.getElementById(buttonId);
+
+            if (!input || !button) {
+                return;
+            }
+
+            button.addEventListener('click', function () {
+                const isPassword = input.type === 'password';
+                input.type = isPassword ? 'text' : 'password';
+                button.setAttribute(
+                    'aria-label',
+                    isPassword ? 'Sembunyikan password' : 'Tampilkan password'
+                );
+            });
+        };
+
+        togglePasswordVisibility('password', 'toggle_password');
+        togglePasswordVisibility('password_confirmation', 'toggle_password_confirmation');
+    });
+</script>
+@endpush

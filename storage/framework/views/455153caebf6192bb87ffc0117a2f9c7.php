@@ -184,18 +184,18 @@ unset($__errorArgs, $__bag); ?>
 
                     <!-- Alamat Selama Cuti -->
                     <div class="mt-6">
-                        <label for="alamat_selama_cuti" class="block text-sm font-medium text-gray-700 mb-2">
+                        <label for="alamat_cuti" class="block text-sm font-medium text-gray-700 mb-2">
                             Alamat Selama Cuti <span class="text-red-500">*</span>
                         </label>
-                        <textarea name="alamat_selama_cuti" id="alamat_selama_cuti" rows="2" class="form-input <?php $__errorArgs = ['alamat_selama_cuti'];
+                        <textarea name="alamat_cuti" id="alamat_cuti" rows="2" class="form-input <?php $__errorArgs = ['alamat_cuti'];
 $__bag = $errors->getBag($__errorArgs[1] ?? 'default');
 if ($__bag->has($__errorArgs[0])) :
 if (isset($message)) { $__messageOriginal = $message; }
 $message = $__bag->first($__errorArgs[0]); ?> border-red-500 <?php unset($message);
 if (isset($__messageOriginal)) { $message = $__messageOriginal; }
 endif;
-unset($__errorArgs, $__bag); ?>" placeholder="Masukkan alamat lengkap..." required><?php echo e(old('alamat_selama_cuti')); ?></textarea>
-                        <?php $__errorArgs = ['alamat_selama_cuti'];
+unset($__errorArgs, $__bag); ?>" placeholder="Masukkan alamat lengkap..." required><?php echo e(old('alamat_cuti')); ?></textarea>
+                        <?php $__errorArgs = ['alamat_cuti'];
 $__bag = $errors->getBag($__errorArgs[1] ?? 'default');
 if ($__bag->has($__errorArgs[0])) :
 if (isset($message)) { $__messageOriginal = $message; }
@@ -209,18 +209,18 @@ unset($__errorArgs, $__bag); ?>
 
                     <!-- No Telepon -->
                     <div class="mt-6">
-                        <label for="no_telp" class="block text-sm font-medium text-gray-700 mb-2">
+                        <label for="no_telp_cuti" class="block text-sm font-medium text-gray-700 mb-2">
                             No. Telepon Selama Cuti <span class="text-red-500">*</span>
                         </label>
-                        <input type="tel" name="no_telp" id="no_telp" class="form-input <?php $__errorArgs = ['no_telp'];
+                        <input type="tel" name="no_telp_cuti" id="no_telp_cuti" class="form-input <?php $__errorArgs = ['no_telp_cuti'];
 $__bag = $errors->getBag($__errorArgs[1] ?? 'default');
 if ($__bag->has($__errorArgs[0])) :
 if (isset($message)) { $__messageOriginal = $message; }
 $message = $__bag->first($__errorArgs[0]); ?> border-red-500 <?php unset($message);
 if (isset($__messageOriginal)) { $message = $__messageOriginal; }
 endif;
-unset($__errorArgs, $__bag); ?>" placeholder="08xxxxxxxxxx" pattern="[0-9]{10,15}" value="<?php echo e(old('no_telp')); ?>" required>
-                        <?php $__errorArgs = ['no_telp'];
+unset($__errorArgs, $__bag); ?>" placeholder="08xxxxxxxxxx" pattern="[0-9]{10,15}" value="<?php echo e(old('no_telp_cuti')); ?>" required>
+                        <?php $__errorArgs = ['no_telp_cuti'];
 $__bag = $errors->getBag($__errorArgs[1] ?? 'default');
 if ($__bag->has($__errorArgs[0])) :
 if (isset($message)) { $__messageOriginal = $message; }

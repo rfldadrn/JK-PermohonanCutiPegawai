@@ -155,6 +155,8 @@ class CutiController extends Controller
                 ->with('error', 'Permohonan cuti ini tidak dapat dibatalkan karena sudah ' . strtolower(str_replace('_', ' ', $cuti->status)) . '.');
         }
 
+        $statusSebelumDibatalkan = $cuti->status;
+
         // Update status menjadi DIBATALKAN
         $cuti->update([
             'status' => 'DIBATALKAN'
@@ -163,24 +165,24 @@ class CutiController extends Controller
         // Buat notifikasi untuk atasan (jika ada)
         if ($cuti->atasan_id) {
             \App\Models\Notifikasi::create([
-                'pegawai_id' => $cuti->atasan_id,
-                'permohonan_cuti_id' => $cuti->id,
+                'user_id' => $cuti->atasan_id,
+                'permohonan_id' => $cuti->id,
                 'judul' => 'Permohonan Cuti Dibatalkan',
                 'pesan' => "Permohonan cuti dari {$user->nama} dengan nomor {$cuti->nomor_permohonan} telah dibatalkan oleh pemohon.",
-                'tipe' => 'permohonan_dibatalkan',
-                'is_read' => false
+                'is_read' => false,
+                'created_at' => now(),
             ]);
         }
 
         // Buat notifikasi untuk pejabat (jika status sudah sampai pejabat)
-        if ($cuti->status == 'MENUNGGU_PEJABAT' && $cuti->pejabat_id) {
+        if ($statusSebelumDibatalkan == 'MENUNGGU_PEJABAT' && $cuti->pejabat_id) {
             \App\Models\Notifikasi::create([
-                'pegawai_id' => $cuti->pejabat_id,
-                'permohonan_cuti_id' => $cuti->id,
+                'user_id' => $cuti->pejabat_id,
+                'permohonan_id' => $cuti->id,
                 'judul' => 'Permohonan Cuti Dibatalkan',
                 'pesan' => "Permohonan cuti dari {$user->nama} dengan nomor {$cuti->nomor_permohonan} telah dibatalkan oleh pemohon.",
-                'tipe' => 'permohonan_dibatalkan',
-                'is_read' => false
+                'is_read' => false,
+                'created_at' => now(),
             ]);
         }
 

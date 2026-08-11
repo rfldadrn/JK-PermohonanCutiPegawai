@@ -48,10 +48,7 @@
 </head>
 <body>
     <div class="header">
-        <h2>PEMERINTAH KOTA PADANG</h2>
-        <h2>BADAN KEPEGAWAIAN DAERAH</h2>
-        <p>Jl. Bagindo Azis Chan No. 4 Padang</p>
-        <p>Telepon: (0751) 123456 | Email: bkd@padang.go.id</p>
+        @include('laporan.pdf.partials.kopsurat')
         <hr style="margin-top: 10px; border: 1px solid #000;">
         <h3 style="margin-top: 15px; font-size: 13px;">LAPORAN SISA HAK CUTI PEGAWAI</h3>
         <p>Tahun: {{ $tahun }}</p>
